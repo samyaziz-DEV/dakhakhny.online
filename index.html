@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f8fafc">
-<title>الدخاخني ستور | EL-DKHAKHNY Store</title>
+<title>الدخاخني ستور | EL-DKHAKHNY 3D Store</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
@@ -18,10 +18,9 @@
   --good: #059669;
   --warn: #d97706;
   --bad: #dc2626;
-  /* Liquid Glass */
   --glass: rgba(255, 255, 255, 0.72);
-  --glass-strong: rgba(255, 255, 255, 0.9);
-  --glass-border: rgba(255, 255, 255, 0.95);
+  --glass-strong: rgba(255, 255, 255, 0.92);
+  --glass-border: rgba(255, 255, 255, 0.96);
   --line: rgba(15, 23, 42, 0.08);
   --shadow: 0 14px 34px -10px rgba(15, 23, 42, 0.08), inset 0 1px 1px rgba(255, 255, 255, 0.95);
   --display: 'Plus Jakarta Sans', 'Cairo', sans-serif;
@@ -93,40 +92,16 @@ button { cursor: pointer; }
   align-items: center;
   gap: 16px;
 }
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-weight: 900;
-  font-size: 1.15rem;
-}
-.logo-dot {
-  width: 12px; height: 12px;
-  border-radius: 50%;
-  background: var(--c);
-  box-shadow: 0 0 12px rgba(220, 38, 38, 0.5);
-}
-.cat-nav {
-  display: flex;
-  gap: 4px;
-  flex: 1;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 1.15rem; }
+.logo-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--c); box-shadow: 0 0 12px rgba(220, 38, 38, 0.5); }
+.cat-nav { display: flex; gap: 4px; flex: 1; overflow-x: auto; scrollbar-width: none; }
 .cat-nav::-webkit-scrollbar { display: none; }
 .cat-nav a {
-  padding: 7px 13px;
-  border-radius: 999px;
-  color: var(--mute);
-  white-space: nowrap;
-  font-size: 0.86rem;
-  font-weight: 700;
-  transition: all 0.22s;
+  padding: 7px 13px; border-radius: 999px; color: var(--mute);
+  white-space: nowrap; font-size: 0.86rem; font-weight: 700; transition: all 0.22s;
 }
 .cat-nav a:hover, .cat-nav a[aria-current="true"] {
-  background: #fff;
-  color: var(--ink);
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  background: #fff; color: var(--ink); box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
 }
 .actions { display: flex; gap: 8px; margin-inline-start: auto; align-items: center; }
 
@@ -146,15 +121,8 @@ button { cursor: pointer; }
 .cart-btn { background: var(--ink); color: #fff; border-color: var(--ink); }
 .cart-btn:hover { background: var(--c); border-color: var(--c); color: #fff; }
 .cart-btn b {
-  background: var(--c);
-  color: #fff;
-  border-radius: 999px;
-  min-width: 21px;
-  height: 21px;
-  display: grid;
-  place-items: center;
-  font-size: 0.75rem;
-  padding: 0 6px;
+  background: var(--c); color: #fff; border-radius: 999px;
+  min-width: 21px; height: 21px; display: grid; place-items: center; font-size: 0.75rem; padding: 0 6px;
 }
 .cart-btn:hover b { background: #fff; color: var(--c); }
 
@@ -184,7 +152,7 @@ button { cursor: pointer; }
   body.menu .cat-nav { display: flex; }
 }
 
-/* ================= SECTIONS & HERO ================= */
+/* ================= SECTIONS & 3D HERO STAGE ================= */
 main { flex: 1; width: 100%; }
 .sec { max-width: 1280px; margin: 0 auto; padding: 28px 16px; }
 .sec-h { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
@@ -199,10 +167,10 @@ main { flex: 1; width: 100%; }
 }
 .hero-inner {
   border-radius: 30px;
-  padding: 34px 38px;
+  padding: 28px 34px;
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 28px;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 24px;
   align-items: center;
   overflow: hidden;
   position: relative;
@@ -218,34 +186,53 @@ main { flex: 1; width: 100%; }
   margin-bottom: 12px;
 }
 .hero-inner h1 {
-  font-size: clamp(1.75rem, 3.4vw, 2.65rem);
+  font-size: clamp(1.7rem, 3.2vw, 2.55rem);
   font-weight: 900;
   line-height: 1.25;
   margin-bottom: 12px;
 }
 .hero-inner p {
   color: var(--mute);
-  font-size: 0.96rem;
-  margin-bottom: 22px;
-  max-width: 540px;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  max-width: 520px;
 }
-.hero-img-wrap {
+
+/* مسرح الـ 3D التفاعلي في الرئيسية */
+.hero-3d-stage {
   position: relative;
+  height: 360px;
   border-radius: 24px;
+  background: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.95) 0%, rgba(241,245,249,0.65) 100%);
+  border: 1.5px solid #fff;
+  box-shadow: inset 0 2px 12px rgba(15,23,42,0.04), 0 18px 36px -14px rgba(15,23,42,0.12);
   overflow: hidden;
-  height: 290px;
-  box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.18);
-  border: 2px solid #fff;
 }
-.hero-img-wrap img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  animation: heroZoom 12s ease-in-out infinite alternate;
+.hero-3d-stage canvas {
+  width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y;
 }
-@keyframes heroZoom {
-  0% { transform: scale(1); }
-  100% { transform: scale(1.07); }
+.hero-3d-stage canvas:active { cursor: grabbing; }
+.stage-hud {
+  position: absolute;
+  bottom: 12px; left: 12px; right: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.82);
+  backdrop-filter: blur(14px);
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid #fff;
+  box-shadow: 0 6px 20px rgba(15,23,42,0.08);
 }
+.stage-title { font-weight: 900; font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stage-arrows { display: flex; gap: 6px; align-items: center; }
+.mini-arrow {
+  width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line);
+  background: #fff; font-weight: 900; display: grid; place-items: center; font-size: 0.85rem;
+}
+.mini-arrow:hover { background: var(--ink); color: #fff; }
 
 .cta {
   background: var(--ink);
@@ -284,61 +271,34 @@ main { flex: 1; width: 100%; }
   padding: 0 16px;
   gap: 14px;
 }
-.strip-item {
-  border-radius: 20px;
-  padding: 16px 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
+.strip-item { border-radius: 20px; padding: 16px 20px; display: flex; flex-direction: column; gap: 3px; }
 .strip-item b { font-size: 0.95rem; font-weight: 900; }
 .strip-item span { color: var(--mute); font-size: 0.84rem; }
-@media (max-width: 760px) {
-  .hero-inner { grid-template-columns: 1fr; padding: 24px 20px; }
-  .hero-img-wrap { height: 210px; }
+@media (max-width: 820px) {
+  .hero-inner { grid-template-columns: 1fr; padding: 22px 18px; }
+  .hero-3d-stage { height: 300px; }
   .strip { grid-template-columns: 1fr; }
 }
 
 /* ================= CATEGORIES WITH REAL IMAGES ================= */
-.cats {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
-  gap: 14px;
-}
+.cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 14px; }
 .cat {
-  border-radius: 22px;
-  padding: 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  text-align: center;
-  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  border-radius: 22px; padding: 12px; display: flex; flex-direction: column; gap: 10px;
+  text-align: center; transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
 }
-.cat:hover {
-  transform: translateY(-4px);
-  background: var(--glass-strong);
-}
-.cat-img {
-  height: 110px;
-  border-radius: 16px;
-  overflow: hidden;
-  background: #fff;
-}
+.cat:hover { transform: translateY(-4px); background: var(--glass-strong); }
+.cat-img { height: 110px; border-radius: 16px; overflow: hidden; background: #fff; }
 .cat-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s; }
 .cat:hover .cat-img img { transform: scale(1.08); }
 .cat-meta { display: flex; justify-content: space-between; align-items: center; padding: 0 4px; font-weight: 800; font-size: 0.9rem; }
 .cat-meta small { background: var(--c-soft); color: var(--c); padding: 1px 8px; border-radius: 99px; font-size: 0.76rem; }
 
-/* ================= PRODUCT CARDS & ANIMATION ================= */
+/* ================= 3D TILT PRODUCT CARDS ================= */
 @keyframes cardReveal {
   from { opacity: 0; transform: translateY(16px); }
   to { opacity: 1; transform: translateY(0); }
 }
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
-  gap: 18px;
-}
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 18px; perspective: 1000px; }
 @media (max-width: 520px) { .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
 
 .card {
@@ -347,39 +307,41 @@ main { flex: 1; width: 100%; }
   display: flex;
   flex-direction: column;
   animation: cardReveal 0.45s ease backwards;
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, background 0.28s;
+  transform-style: preserve-3d;
+  transition: transform 0.18s ease-out, box-shadow 0.28s ease, background 0.28s;
+  position: relative;
 }
 .card:hover {
-  transform: translateY(-6px);
   background: var(--glass-strong);
-  box-shadow: 0 22px 42px -12px rgba(15, 23, 42, 0.13), inset 0 1px 1px #fff;
+  box-shadow: 0 24px 44px -12px rgba(15, 23, 42, 0.15), inset 0 1px 1px #fff;
 }
+.card-glare {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgba(255,255,255,0.55) 0%, transparent 65%);
+  opacity: 0;
+  transition: opacity 0.2s;
+  z-index: 3;
+}
+.card:hover .card-glare { opacity: 1; }
+
 .ph {
-  position: relative;
-  aspect-ratio: 1;
-  display: block;
-  background: #fff;
-  overflow: hidden;
+  position: relative; aspect-ratio: 1; display: block; background: #fff; overflow: hidden;
 }
-.ph img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-}
+.ph img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
 .card:hover .ph img { transform: scale(1.07); }
 .badge {
-  position: absolute;
-  top: 12px;
-  inset-inline-start: 12px;
-  background: var(--good);
-  color: #fff;
-  font-size: 0.74rem;
-  font-weight: 800;
-  padding: 3px 10px;
-  border-radius: 999px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  position: absolute; top: 12px; inset-inline-start: 12px;
+  background: var(--good); color: #fff; font-size: 0.74rem; font-weight: 800;
+  padding: 3px 10px; border-radius: 999px; box-shadow: 0 4px 10px rgba(0,0,0,0.12); z-index: 2;
 }
 .badge.off { background: #475569; }
+.badge-3d {
+  position: absolute; top: 12px; inset-inline-end: 12px;
+  background: rgba(15,23,42,0.75); color: #fff; font-size: 0.7rem; font-weight: 800;
+  padding: 3px 9px; border-radius: 999px; backdrop-filter: blur(6px); z-index: 2;
+}
 
 .meta { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
 .brand { font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); font-weight: 800; }
@@ -391,15 +353,8 @@ main { flex: 1; width: 100%; }
 .pr.big b { font-size: 1.8rem; color: var(--c); }
 
 .mini {
-  margin-top: 10px;
-  background: var(--ink);
-  color: #fff;
-  border: 0;
-  border-radius: 14px;
-  padding: 9px 12px;
-  font-weight: 800;
-  font-size: 0.84rem;
-  transition: all 0.2s;
+  margin-top: 10px; background: var(--ink); color: #fff; border: 0; border-radius: 14px;
+  padding: 9px 12px; font-weight: 800; font-size: 0.84rem; transition: all 0.2s;
 }
 .mini:hover { background: var(--c); transform: scale(1.02); }
 .mini:active { transform: scale(0.97); }
@@ -407,16 +362,9 @@ main { flex: 1; width: 100%; }
 /* ================= INPUTS, CHIPS & FORMS ================= */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .chip {
-  border: 1px solid var(--glass-border);
-  border-radius: 999px;
-  padding: 7px 16px;
-  font-size: 0.85rem;
-  font-weight: 700;
-  background: var(--glass);
-  backdrop-filter: blur(12px);
-  color: var(--ink);
-  display: inline-block;
-  transition: 0.2s;
+  border: 1px solid var(--glass-border); border-radius: 999px; padding: 7px 16px;
+  font-size: 0.85rem; font-weight: 700; background: var(--glass); backdrop-filter: blur(12px);
+  color: var(--ink); display: inline-block; transition: 0.2s;
 }
 .chip[aria-current="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
 .chip:hover { background: #fff; }
@@ -425,33 +373,32 @@ main { flex: 1; width: 100%; }
 .tools { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
 .tools input { flex: 1; min-width: 200px; }
 input, select, textarea {
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(15, 23, 42, 0.14);
-  border-radius: 14px;
-  padding: 11px 14px;
-  width: 100%;
-  color: var(--ink);
-  outline: none;
-  transition: border-color 0.2s, box-shadow 0.2s;
+  background: rgba(255, 255, 255, 0.92); border: 1px solid rgba(15, 23, 42, 0.14);
+  border-radius: 14px; padding: 11px 14px; width: 100%; color: var(--ink); outline: none;
 }
-input:focus, select:focus, textarea:focus {
-  border-color: var(--c);
-  box-shadow: 0 0 0 3px var(--c-soft);
-}
+input:focus, select:focus, textarea:focus { border-color: var(--c); box-shadow: 0 0 0 3px var(--c-soft); }
 .tools select { width: auto; }
 
-/* ================= PDP, CART & CHECKOUT ================= */
+/* ================= PDP 360° 3D IMAGE VIEWER ================= */
 .pdp { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
 @media (max-width: 800px) { .pdp { grid-template-columns: 1fr; gap: 18px; } }
 .pdp-media {
+  position: relative;
   aspect-ratio: 1;
-  border-radius: 26px;
+  border-radius: 28px;
   overflow: hidden;
-  background: #fff;
+  background: radial-gradient(circle at 50% 45%, #ffffff 0%, #e2e8f0 100%);
   border: 2px solid #fff;
   box-shadow: var(--shadow);
 }
-.pdp-media img { width: 100%; height: 100%; object-fit: cover; }
+.pdp-media canvas { width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y; }
+.pdp-media canvas:active { cursor: grabbing; }
+.hint-3d {
+  position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%);
+  background: rgba(15, 23, 42, 0.78); color: #fff;
+  padding: 6px 16px; border-radius: 999px; font-size: 0.78rem; font-weight: 800;
+  backdrop-filter: blur(8px); pointer-events: none; white-space: nowrap;
+}
 .pdp-info h1 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); font-weight: 900; margin: 4px 0 10px; }
 .desc { color: var(--mute); line-height: 1.7; margin: 10px 0 16px; }
 .fld { display: flex; flex-direction: column; gap: 6px; font-size: 0.85rem; font-weight: 700; color: var(--mute); margin-bottom: 12px; }
@@ -466,13 +413,11 @@ input:focus, select:focus, textarea:focus {
 .qty.sm span { min-width: 28px; text-align: center; font-weight: 800; }
 .stock { color: var(--good); font-size: 0.88rem; font-weight: 800; }
 
+/* ================= CART & CHECKOUT ================= */
 .two { display: grid; grid-template-columns: 1fr 370px; gap: 28px; align-items: start; }
 @media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
 .lines { display: flex; flex-direction: column; gap: 12px; }
-.line {
-  display: grid; grid-template-columns: 82px 1fr auto; gap: 14px; align-items: center;
-  border-radius: 20px; padding: 12px;
-}
+.line { display: grid; grid-template-columns: 82px 1fr auto; gap: 14px; align-items: center; border-radius: 20px; padding: 12px; }
 .line .th { width: 82px; height: 82px; border-radius: 14px; overflow: hidden; background: #fff; }
 .line .th img { width: 100%; height: 100%; object-fit: cover; }
 .li { display: flex; flex-direction: column; gap: 4px; }
@@ -490,11 +435,8 @@ input:focus, select:focus, textarea:focus {
 
 .pms { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 10px; margin-bottom: 12px; }
 .pm {
-  border: 1.5px solid var(--line);
-  border-radius: 14px;
-  padding: 12px;
-  display: flex; gap: 8px; align-items: center;
-  cursor: pointer; background: #fff; font-weight: 800; font-size: 0.86rem;
+  border: 1.5px solid var(--line); border-radius: 14px; padding: 12px;
+  display: flex; gap: 8px; align-items: center; cursor: pointer; background: #fff; font-weight: 800; font-size: 0.86rem;
 }
 .pm input { width: auto; accent-color: var(--c); }
 .pm:has(input:checked) { border-color: var(--c); background: var(--c-soft); color: var(--c); }
@@ -520,80 +462,46 @@ input:focus, select:focus, textarea:focus {
 .addrs { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-bottom: 20px; }
 .addr { border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
 
-/* Promo Popup */
 .promo-modal {
   position: fixed; inset: 0; z-index: 90;
-  background: rgba(15, 23, 42, 0.35);
-  backdrop-filter: blur(8px);
+  background: rgba(15, 23, 42, 0.35); backdrop-filter: blur(8px);
   display: grid; place-items: center; padding: 16px;
 }
 .promo-card {
-  width: min(440px, 100%);
-  border-radius: 28px;
-  padding: 28px 24px;
-  text-align: center;
-  position: relative;
-  animation: cardReveal 0.35s ease;
+  width: min(440px, 100%); border-radius: 28px; padding: 28px 24px;
+  text-align: center; position: relative; animation: cardReveal 0.35s ease;
 }
 .promo-code-box {
-  background: var(--c-soft);
-  border: 1.5px dashed var(--c);
-  border-radius: 14px;
-  padding: 12px 16px;
-  margin: 16px 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  background: var(--c-soft); border: 1.5px dashed var(--c); border-radius: 14px;
+  padding: 12px 16px; margin: 16px 0; display: flex; justify-content: space-between; align-items: center;
 }
 
-/* Footer, Toast & Gate */
 .foot {
-  border-top: 1px solid var(--line);
-  margin-top: 50px;
-  padding: 26px 16px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 14px;
-  color: var(--mute);
-  font-size: 0.88rem;
-  background: rgba(255, 255, 255, 0.65);
-  user-select: none;
+  border-top: 1px solid var(--line); margin-top: 50px; padding: 26px 16px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 14px; color: var(--mute); font-size: 0.88rem; background: rgba(255, 255, 255, 0.65); user-select: none;
 }
 .foot b { color: var(--ink); font-size: 1.1rem; font-weight: 900; }
 .toast {
-  position: fixed; inset-inline: 0; bottom: 24px; margin: auto;
-  width: fit-content; max-width: 90vw;
-  background: var(--ink); color: #fff;
-  padding: 11px 22px; border-radius: 999px;
-  font-weight: 800; font-size: 0.88rem;
-  opacity: 0; transform: translateY(20px); pointer-events: none; transition: 0.3s; z-index: 95;
-  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.25);
+  position: fixed; inset-inline: 0; bottom: 24px; margin: auto; width: fit-content; max-width: 90vw;
+  background: var(--ink); color: #fff; padding: 11px 22px; border-radius: 999px;
+  font-weight: 800; font-size: 0.88rem; opacity: 0; transform: translateY(20px); pointer-events: none; transition: 0.3s; z-index: 95;
 }
 .toast.show { opacity: 1; transform: none; } .toast.bad { background: var(--bad); }
 
 #gate {
-  position: fixed; inset: 0; z-index: 98;
-  display: grid; place-items: center; padding: 24px;
-  background: rgba(248, 250, 252, 0.88);
-  backdrop-filter: blur(20px);
-  text-align: center;
+  position: fixed; inset: 0; z-index: 98; display: grid; place-items: center; padding: 24px;
+  background: rgba(248, 250, 252, 0.88); backdrop-filter: blur(20px); text-align: center;
 }
 .gbox { max-width: 440px; border-radius: 28px; padding: 32px 24px; display: flex; flex-direction: column; gap: 14px; align-items: center; }
-.gbox h2 { font-size: 2rem; font-weight: 900; }
-.gbox p { color: var(--mute); }
 
-/* ================= ADMIN STYLES (Light Glass) ================= */
+/* ================= ADMIN STYLES ================= */
 body.adm { display: block; }
 .a-shell { display: grid; grid-template-columns: 230px 1fr; min-height: 100vh; }
 .a-side {
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(20px);
-  border-inline-end: 1px solid var(--line);
-  padding: 20px 12px;
-  position: sticky; top: 0; height: 100vh;
-  display: flex; flex-direction: column; gap: 4px;
+  background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(20px);
+  border-inline-end: 1px solid var(--line); padding: 20px 12px;
+  position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 4px;
 }
 .a-side .logo { padding: 4px 10px 18px; }
 .a-side a.nv, .a-side button.nv {
@@ -632,13 +540,6 @@ table.t tr.click { cursor: pointer; } table.t tr.click:hover td { background: #f
 table.t .num { white-space: nowrap; }
 table.t select, table.t input { padding: 5px 8px; border-radius: 8px; font-size: 0.82rem; width: auto; }
 .thumb { width: 46px; height: 46px; border-radius: 10px; object-fit: cover; background: #f1f5f9; }
-.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-inline-end: 6px; }
-.bars text { fill: var(--mute); font-size: 11px; }
-.bars .grid-l { stroke: var(--line); stroke-width: 1; }
-.bars rect { fill: var(--c); }
-.top-l { display: flex; flex-direction: column; gap: 8px; }
-.top-l div { display: flex; justify-content: space-between; font-size: 0.86rem; }
-.top-l .bar { height: 6px; border-radius: 3px; background: var(--c); margin-top: 4px; }
 .modal { position: fixed; inset: 0; z-index: 85; background: rgba(15, 23, 42, 0.4); backdrop-filter: blur(8px); display: grid; place-items: center; padding: 16px; overflow: auto; }
 .m-box { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 24px; width: min(720px, 100%); max-height: 92vh; overflow: auto; position: relative; box-shadow: 0 25px 50px rgba(15,23,42,0.2); }
 .m-x { position: absolute; inset-block-start: 12px; inset-inline-end: 14px; background: #f1f5f9; border: 0; border-radius: 50%; width: 32px; height: 32px; font-size: 1.3rem; }
@@ -646,7 +547,6 @@ table.t select, table.t input { padding: 5px 8px; border-radius: 8px; font-size:
 .f-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
 @media (max-width: 560px) { .f-grid { grid-template-columns: 1fr; } }
 .f-grid .full { grid-column: 1 / -1; }
-.opt-row { display: grid; grid-template-columns: 1fr 1fr 2fr auto; gap: 6px; margin-bottom: 6px; }
 .kv { display: grid; grid-template-columns: 130px 1fr; gap: 6px 12px; font-size: 0.86rem; margin: 10px 0; }
 .kv dt { color: var(--mute); }
 .login-box { max-width: 390px; margin: 12vh auto; padding: 28px; background: #fff; border-radius: 24px; box-shadow: var(--shadow); }
@@ -716,7 +616,7 @@ table.t select, table.t input { padding: 5px 8px; border-radius: 8px; font-size:
   </div>
 </div>
 
-<!-- ADMIN ROOT (Hidden until 10x Control or ?admin) -->
+<!-- ADMIN ROOT -->
 <div id="adminRoot" hidden>
   <div id="app"><div style="padding:80px; text-align:center;">…</div></div>
   <div id="modal" class="modal" hidden><div class="m-box" role="dialog" aria-modal="true"><button class="m-x" id="mClose" aria-label="Close">×</button><div id="mBody"></div></div></div>
@@ -724,6 +624,7 @@ table.t select, table.t input { padding: 5px 8px; border-radius: 8px; font-size:
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 window.CONFIG = {
@@ -755,29 +656,23 @@ window.I18N = {
     saved_addr: 'Saved addresses', new_addr: 'New address', full_name: 'Full name', phone: 'Phone number', governorate: 'Governorate', city: 'City / area', street: 'Street, building, apartment', order_notes: 'Order notes', notes_ph: 'Anything the courier should know',
     save_addr: 'Save this address for next time', payment: 'Payment method', pm_cod: 'Cash on delivery', pm_vodafone: 'Vodafone Cash', pm_instapay: 'InstaPay', pm_card: 'Visa / Mastercard',
     cod_help: 'Pay {amt} in cash to the courier when your order arrives.', vf_help: 'Send {amt} to this Vodafone Cash number, then send the receipt on WhatsApp.', ip_help: 'Send {amt} to this InstaPay address, then send the receipt on WhatsApp.',
-    card_help: 'Pay securely by card.', transfer_ref: 'Transfer reference', transfer_ref_ph: 'Transaction number or last 4 digits (optional)',
     place_order: 'Confirm Order', placing: 'Placing order…', thanks: 'Thank you, your order is confirmed!', order_no: 'Order number #{n}', send_receipt: 'Send receipt on WhatsApp', wa_msg: 'Hello, this is my order #{n}.', my_orders: 'My orders', keep_shopping: 'Keep shopping',
-    email: 'Email (optional)', password: 'Password', age_confirm: 'I confirm that I am 18 or older.', have_acc: 'Already have an account?', no_acc: 'New here?', confirm_mail: 'Check your email and click the confirmation link.',
+    email: 'Email (optional)', password: 'Password', age_confirm: 'I confirm that I am 18 or older.', have_acc: 'Already have an account?', no_acc: 'New here?',
     tab_orders: 'My orders', tab_profile: 'Profile', tab_addresses: 'Addresses', no_orders: 'You have no orders yet.', pay_by: 'Payment', save: 'Save', saved: 'Saved ✓', delete: 'Delete', edit: 'Edit', no_addr: 'No saved addresses.', add_addr: 'Add an address',
-    st_new: 'New', st_confirmed: 'Confirmed', st_shipped: 'Shipped', st_delivered: 'Delivered', st_cancelled: 'Cancelled', ps_pending: 'Unpaid', ps_paid: 'Paid', ps_failed: 'Failed', ps_refunded: 'Refunded',
+    st_new: 'New', st_confirmed: 'Confirmed', st_shipped: 'Shipped', st_delivered: 'Delivered', st_cancelled: 'Cancelled',
     err_generic: 'Something went wrong. Please try again.', err_load: 'Could not load the shop.', err_login: 'Please log in first.', err_unavail: 'Product unavailable.', err_address: 'Please complete your name, phone, governorate and street.',
-    err_creds: 'Wrong phone/email or password.', err_exists: 'This phone or email is already registered.', err_card: 'Card payment is not available right now.', err_age: 'You must confirm that you are 18 or older.', err_stock: 'Not enough stock for {n}.',
+    err_creds: 'Wrong phone/email or password.', err_exists: 'This phone or email is already registered.', err_age: 'You must confirm that you are 18 or older.', err_stock: 'Not enough stock for {n}.',
     err_email: 'Enter a valid email or leave it empty.', err_pass: 'Password must be at least 6 characters.', err_profile: 'Enter your name and a valid phone number.',
     a_title: 'إدارة الدخاخني ستور', a_login: 'دخول الإدارة', a_not_admin: 'هذا الحساب ليس أدمن.', a_view_shop: 'عرض المتجر',
     a_overview: 'نظرة عامة', a_orders: 'الطلبات', a_products: 'المنتجات', a_categories: 'الأقسام', a_promo: 'العروض والـ Popup', a_customers: 'العملاء', a_settings: 'الإعدادات',
-    k_today: 'مبيعات اليوم', k_7d: 'مبيعات 7 أيام', k_month: 'مبيعات الشهر', k_all: 'إجمالي المبيعات', k_new: 'طلبات جديدة', k_await: 'منتظرة الدفع', k_low: 'مخزون قليل', k_cust: 'العملاء',
-    a_chart: 'المبيعات آخر 14 يوم', a_top: 'الأكثر مبيعاً', a_recent: 'آخر الطلبات', a_none: 'لا توجد بيانات بعد.', a_date: 'التاريخ', a_customer: 'العميل', a_status: 'الحالة', a_address: 'العنوان',
-    a_search_o: 'ابحث برقم الطلب أو الاسم أو الموبايل', a_all_status: 'كل الحالات', a_all_pay: 'كل حالات الدفع', a_export: 'تصدير CSV', a_print: 'طباعة',
+    k_today: 'مبيعات اليوم', k_all: 'إجمالي المبيعات', k_new: 'طلبات جديدة', k_low: 'مخزون قليل', k_cust: 'العملاء',
+    a_recent: 'آخر الطلبات', a_none: 'لا توجد بيانات بعد.', a_date: 'التاريخ', a_customer: 'العميل', a_status: 'الحالة', a_address: 'العنوان',
     a_add_product: 'إضافة منتج', a_name: 'الاسم', a_category: 'القسم', a_price: 'السعر', a_stock: 'المخزون', a_active: 'متاح', a_confirm_del: 'متأكد من الحذف؟',
-    a_brand: 'الماركة', a_name_ar: 'الاسم (عربي)', a_name_en: 'الاسم (إنجليزي)', a_desc_ar: 'الوصف (عربي)', a_desc_en: 'الوصف (إنجليزي)', a_compare: 'السعر قبل الخصم (اختياري)', a_color: 'اللون', a_image: 'الصورة',
-    a_uploading: 'جاري الرفع…', a_options: 'الخيارات', a_options_help: '(مثل النكهة أو النيكوتين)', a_opt_ar: 'العنوان (عربي)', a_opt_en: 'العنوان (إنجليزي)', a_opt_vals: 'القيم مفصولة بفاصلة', a_add_option: 'إضافة خيار',
-    a_featured: 'يظهر في الرئيسية', a_sort: 'الترتيب', a_err_name: 'اكتب اسم المنتج.', a_err_price: 'اكتب سعر صحيح.',
-    a_add_cat: 'إضافة قسم', a_err_cat: 'اكتب الاسمين والـ slug.', a_cat_in_use: 'القسم يحتوي على منتجات.',
-    a_spent: 'إجمالي الشراء', a_joined: 'تاريخ التسجيل', a_s_store: 'اسم المتجر', a_s_wa: 'رقم واتساب', a_s_ship: 'مصاريف الشحن', a_s_free: 'شحن مجاني فوق (0 = غير مفعل)', a_s_vf: 'رقم فودافون كاش', a_s_ip: 'عنوان إنستاباي',
-    a_s_card_note: 'تفعيل الدفع بالكارت يتطلب ربط Paymob.', a_reset: 'إعادة ضبط البيانات'
+    a_brand: 'الماركة', a_name_ar: 'الاسم (عربي)', a_name_en: 'الاسم (إنجليزي)', a_desc_ar: 'الوصف (عربي)', a_compare: 'السعر قبل الخصم (اختياري)', a_image: 'الصورة',
+    a_featured: 'يظهر في الرئيسية', a_s_store: 'اسم المتجر', a_s_wa: 'رقم واتساب', a_s_ship: 'مصاريف الشحن', a_s_vf: 'رقم فودافون كاش', a_s_ip: 'عنوان إنستاباي'
   },
   ar: {
-    site_title: 'الدخاخني ستور | فيب وشيشة وإكسسوارات', egp: 'ج.م', cart: 'السلة', account: 'حسابي', login: 'تسجيل الدخول', logout: 'تسجيل الخروج', register: 'إنشاء حساب', admin: 'لوحة الإدارة',
+    site_title: 'الدخاخني ستور | فيب وشيشة وإكسسوارات 3D', egp: 'ج.م', cart: 'السلة', account: 'حسابي', login: 'تسجيل الدخول', logout: 'تسجيل الخروج', register: 'إنشاء حساب', admin: 'لوحة الإدارة',
     all: 'الكل', all_products: 'كل المنتجات', categories: 'الأقسام', featured: 'مختارات الدخاخني', view_all: 'عرض الكل', shop_now: 'تسوّق الآن',
     whatsapp_us: 'تواصل معنا واتساب',
     s1_t: 'توصيل سريع لباب البيت', s1_d: 'شحن لجميع محافظات مصر في أسرع وقت', s2_t: 'ادفع بالطريقة اللي تريحك', s2_d: 'كاش عند الاستلام أو فودافون كاش أو إنستاباي', s3_t: 'منتجات أصلية 100%', s3_d: 'ضمان الجودة والأصالة منذ 2010',
@@ -789,52 +684,41 @@ window.I18N = {
     saved_addr: 'العناوين المحفوظة', new_addr: 'عنوان جديد', full_name: 'الاسم بالكامل', phone: 'رقم الموبايل (واتساب)', governorate: 'المحافظة', city: 'المدينة / المنطقة', street: 'الشارع والعمارة والشقة', order_notes: 'ملاحظات على الطلب', notes_ph: 'أي تفاصيل إضافية للمندوب',
     save_addr: 'احفظ العنوان ده للمرات الجاية', payment: 'طريقة الدفع', pm_cod: 'الدفع عند الاستلام', pm_vodafone: 'فودافون كاش', pm_instapay: 'إنستاباي', pm_card: 'فيزا / ماستركارد',
     cod_help: 'ادفع {amt} كاش للمندوب عند استلام طلبك.', vf_help: 'حوّل {amt} على رقم فودافون كاش التالي، ثم أرسل صورة التحويل على واتساب لتأكيد الطلب فوراً.', ip_help: 'حوّل {amt} على حساب إنستاباي التالي، ثم أرسل صورة التحويل على واتساب.',
-    card_help: 'الدفع الإلكتروني بالبطاقة البنكية.', transfer_ref: 'رقم مرجع التحويل', transfer_ref_ph: 'رقم العملية أو آخر 4 أرقام (اختياري)',
     place_order: 'تأكيد الطلب الآن', placing: 'جاري تسجيل الطلب…', thanks: 'شكراً لك، تم استلام طلبك بنجاح!', order_no: 'رقم الطلب #{n}', send_receipt: 'إرسال الإيصال على واتساب', wa_msg: 'مرحباً الدخاخني ستور، هذا تأكيد / إيصال طلبي رقم #{n}.', my_orders: 'طلباتي السابقة', keep_shopping: 'متابعة التسوق',
-    email: 'البريد الإلكتروني (اختياري)', password: 'كلمة المرور', age_confirm: 'أؤكد أن عمري 18 سنة أو أكثر.', have_acc: 'لديك حساب بالفعل؟', no_acc: 'ليس لديك حساب؟', confirm_mail: 'تم إرسال رابط التأكيد لبريدك.',
+    email: 'البريد الإلكتروني (اختياري)', password: 'كلمة المرور', age_confirm: 'أؤكد أن عمري 18 سنة أو أكثر.', have_acc: 'لديك حساب بالفعل؟', no_acc: 'ليس لديك حساب؟',
     tab_orders: 'طلباتي', tab_profile: 'بياناتي', tab_addresses: 'عناويني', no_orders: 'لا توجد طلبات سابقة.', pay_by: 'الدفع', save: 'حفظ', saved: 'تم الحفظ ✓', delete: 'حذف', edit: 'تعديل', no_addr: 'لا توجد عناوين محفوظة.', add_addr: 'إضافة عنوان جديد',
-    st_new: 'جديد', st_confirmed: 'تم التأكيد', st_shipped: 'جاري التوصيل', st_delivered: 'تم التسليم', st_cancelled: 'ملغي', ps_pending: 'عند الاستلام / معلق', ps_paid: 'مدفوع', ps_failed: 'فشل الدفع', ps_refunded: 'مسترد',
+    st_new: 'جديد', st_confirmed: 'تم التأكيد', st_shipped: 'جاري التوصيل', st_delivered: 'تم التسليم', st_cancelled: 'ملغي',
     err_generic: 'حدث خطأ، حاول مرة أخرى.', err_load: 'تعذر تحميل المتجر.', err_login: 'يرجى تسجيل الدخول أولاً.', err_unavail: 'أحد المنتجات غير متوفر حالياً.', err_address: 'يرجى إدخال الاسم ورقم الموبايل والمحافظة والعنوان.',
-    err_creds: 'رقم الموبايل أو كلمة المرور غير صحيحة.', err_exists: 'رقم الموبايل أو البريد مسجل بالفعل.', err_card: 'الدفع بالكارت غير متاح حالياً.', err_age: 'يجب تأكيد أن عمرك 18 سنة أو أكثر.', err_stock: 'الكمية المتاحة من {n} غير كافية.',
+    err_creds: 'رقم الموبايل أو كلمة المرور غير صحيحة.', err_exists: 'رقم الموبايل أو البريد مسجل بالفعل.', err_age: 'يجب تأكيد أن عمرك 18 سنة أو أكثر.', err_stock: 'الكمية المتاحة من {n} غير كافية.',
     err_email: 'أدخل بريداً إلكترونياً صحيحاً أو اتركه فارغاً.', err_pass: 'كلمة المرور يجب أن تكون 6 أحرف على الأقل.', err_profile: 'أدخل الاسم ورقم موبايل صحيح.',
     a_title: 'إدارة الدخاخني ستور', a_login: 'دخول لوحة الإدارة', a_not_admin: 'هذا الحساب لا يملك صلاحية الإدارة.', a_view_shop: 'العودة للمتجر',
     a_overview: 'نظرة عامة', a_orders: 'الطلبات', a_products: 'المنتجات والأسعار', a_categories: 'الأقسام', a_promo: '🎁 العروض والـ Popup والخصومات', a_customers: 'العملاء', a_settings: 'الإعدادات',
-    k_today: 'مبيعات اليوم', k_7d: 'مبيعات 7 أيام', k_month: 'مبيعات الشهر', k_all: 'إجمالي المبيعات', k_new: 'طلبات جديدة', k_await: 'منتظرة الدفع', k_low: 'مخزون قليل (5 أو أقل)', k_cust: 'العملاء',
-    a_chart: 'المبيعات آخر 14 يوم', a_top: 'الأكثر مبيعاً', a_recent: 'آخر الطلبات', a_none: 'لا توجد بيانات بعد.', a_date: 'التاريخ', a_customer: 'العميل', a_status: 'الحالة', a_address: 'العنوان',
-    a_search_o: 'ابحث برقم الطلب أو الاسم أو الموبايل', a_all_status: 'كل الحالات', a_all_pay: 'كل حالات الدفع', a_export: 'تصدير CSV', a_print: 'طباعة',
+    k_today: 'مبيعات اليوم', k_all: 'إجمالي المبيعات', k_new: 'طلبات جديدة', k_low: 'مخزون قليل', k_cust: 'العملاء',
+    a_recent: 'آخر الطلبات', a_none: 'لا توجد بيانات بعد.', a_date: 'التاريخ', a_customer: 'العميل', a_status: 'الحالة', a_address: 'العنوان',
     a_add_product: '+ إضافة منتج', a_name: 'الاسم', a_category: 'القسم', a_price: 'السعر', a_stock: 'المخزون', a_active: 'متاح للبيع', a_confirm_del: 'هل أنت متأكد من الحذف؟',
-    a_brand: 'الماركة', a_name_ar: 'الاسم (عربي)', a_name_en: 'الاسم (إنجليزي)', a_desc_ar: 'الوصف (عربي)', a_desc_en: 'الوصف (إنجليزي)', a_compare: 'السعر قبل الخصم (اختياري)', a_color: 'اللون', a_image: 'صورة المنتج',
-    a_uploading: 'جاري الرفع…', a_options: 'الخيارات', a_options_help: '(مثل النكهة أو تركيز النيكوتين)', a_opt_ar: 'العنوان (عربي)', a_opt_en: 'العنوان (إنجليزي)', a_opt_vals: 'القيم مفصولة بفاصلة', a_add_option: 'إضافة خيار',
-    a_featured: 'عرض في الصفحة الرئيسية', a_sort: 'الترتيب', a_err_name: 'اكتب اسم المنتج.', a_err_price: 'اكتب سعر صحيح.',
-    a_add_cat: '+ إضافة قسم', a_err_cat: 'اكتب الاسمين والـ slug.', a_cat_in_use: 'القسم يحتوي على منتجات، احذفها أو انقلها أولاً.',
-    a_spent: 'إجمالي الشراء', a_joined: 'تاريخ التسجيل', a_s_store: 'اسم المتجر', a_s_wa: 'رقم واتساب (بكود الدولة)', a_s_ship: 'تكلفة الشحن', a_s_free: 'شحن مجاني فوق (0 = غير مفعل)', a_s_vf: 'رقم فودافون كاش', a_s_ip: 'عنوان إنستاباي',
-    a_s_card_note: 'الدفع بالكارت يتطلب ربط Paymob.', a_reset: 'إعادة ضبط البيانات الافتراضية'
+    a_brand: 'الماركة', a_name_ar: 'الاسم (عربي)', a_name_en: 'الاسم (إنجليزي)', a_desc_ar: 'الوصف (عربي)', a_compare: 'السعر قبل الخصم (اختياري)', a_image: 'صورة المنتج (تتحول 3D تلقائياً)',
+    a_featured: 'عرض في الرئيسية', a_s_store: 'اسم المتجر', a_s_wa: 'رقم واتساب (بكود الدولة)', a_s_ship: 'تكلفة الشحن', a_s_vf: 'رقم فودافون كاش', a_s_ip: 'عنوان إنستاباي'
   }
 };
 
-/* ======================= DATA LAYER (Real Images + Optional Email + Promos) ======================= */
+/* ======================= DATA LAYER ======================= */
 (function () {
-  const C = window.CONFIG || {};
-  const demo = !(C.SUPABASE_URL && C.SUPABASE_ANON_KEY && window.supabase);
   const METHODS = ['cod', 'vodafone_cash', 'instapay', 'card'];
-
-  // صور حقيقية عالية الجودة للمنتجات والتصنيفات
   const IMG = {
-    hero: "https://images.unsplash.com/photo-1560913210-91e811432111?auto=format&fit=crop&w=900&q=80",
-    vape1: "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=600&q=80",
-    vape2: "https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?auto=format&fit=crop&w=600&q=80",
-    dispo: "https://images.unsplash.com/photo-1555487505-8603a1a69755?auto=format&fit=crop&w=600&q=80",
-    liquid1: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=600&q=80",
-    liquid2: "https://images.unsplash.com/photo-1603569283847-aa295f0d016a?auto=format&fit=crop&w=600&q=80",
-    shisha: "https://images.unsplash.com/photo-1527661591475-527312dd65f5?auto=format&fit=crop&w=600&q=80",
-    molasses: "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&q=80",
-    coils: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    acc: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80"
+    vape1: "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=700&q=85",
+    vape2: "https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?auto=format&fit=crop&w=700&q=85",
+    dispo: "https://images.unsplash.com/photo-1555487505-8603a1a69755?auto=format&fit=crop&w=700&q=85",
+    liquid1: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85",
+    liquid2: "https://images.unsplash.com/photo-1603569283847-aa295f0d016a?auto=format&fit=crop&w=700&q=85",
+    shisha: "https://images.unsplash.com/photo-1527661591475-527312dd65f5?auto=format&fit=crop&w=700&q=85",
+    molasses: "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=85",
+    coils: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=85",
+    acc: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=700&q=85"
   };
   window.STORE_IMAGES = IMG;
 
   function mock() {
-    const KEY = 'dkh_glass_v1';
+    const KEY = 'dkh_glass_3d_v2';
     const uid = () => 'id' + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
     const seed = () => {
       const P = (category, brand, en, ar, price, stock, img, opts, extra) => ({
@@ -867,7 +751,7 @@ window.I18N = {
           P('coils', 'Vaporesso', 'XROS Mesh Pods (2 Pack)', 'بودات إكسروس أصلية (قطعتين)', 320, 45, IMG.coils, [{ label_en: 'Resistance', label_ar: 'المقاومة', values: ['0.6 ohm', '0.8 ohm'] }], { f: 1 }),
           P('shisha', 'Dakhakhni', 'Modern Glass Shisha Set', 'شيشة زجاج مودرن كاملة', 950, 8, IMG.shisha, [], { f: 1, cp: 1150, da: 'شيشة زجاج مقوى بقاعدة ثابتة ولي سيليكون وحجر فخار.' }),
           P('molasses', 'Al Fakher', 'Double Apple 250g', 'معسل الفاخر تفاحتين 250 جم', 165, 40, IMG.molasses, [], { f: 1, da: 'معسل الفاخر الإماراتي الأصلي بنكهة التفاحتين.' }),
-          P('accessories', 'Dakhakhni', 'Coconut Charcoal 1kg + Cable', 'فحم جوز هند طبيعي 1 كيلو', 135, 50, IMG.acc, [], { da: 'فحم جوز هند طبيعي بدون رائحة يدوم طويلاً.' })
+          P('accessories', 'Dakhakhni', 'Coconut Charcoal 1kg', 'فحم جوز هند طبيعي 1 كيلو', 135, 50, IMG.acc, [], { da: 'فحم جوز هند طبيعي بدون رائحة يدوم طويلاً.' })
         ],
         settings: {
           store_name: 'الدخاخني ستور', shipping_fee: 60, free_shipping_over: 0, whatsapp: '201111772303', vodafone_number: '01111772303',
@@ -955,11 +839,10 @@ window.I18N = {
           if (c) discount = c.type === 'percent' ? Math.round((sub * c.value) / 100) : Math.min(sub, Number(c.value));
         }
         let ship = +s.shipping_fee || 0;
-        if (+s.free_shipping_over > 0 && sub >= +s.free_shipping_over) ship = 0;
         const number = 1000 + db.orders.length + 1;
         const total = Math.max(0, sub - discount) + ship;
         const order = {
-          id: uid(), number, user_id: u.id, status: 'new', payment_method: method, payment_status: 'pending', payment_ref: null,
+          id: uid(), number, user_id: u.id, status: 'new', payment_method: method, payment_status: 'pending',
           subtotal: sub, discount, coupon: couponCode || '', shipping: ship, total,
           customer_name: address.full_name, phone: address.phone,
           governorate: address.governorate, city: address.city || '', street: address.street, notes: notes || '', created_at: new Date().toISOString(),
@@ -987,16 +870,6 @@ window.I18N = {
       },
       async deleteProduct(id) { admin(); db.products = db.products.filter(p => p.id !== id); save(); },
       async allCategories() { admin(); return delay(sorted(db.categories)); },
-      async saveCategory(c) {
-        admin(); const i = db.categories.findIndex(x => x.slug === (c._old || c.slug)); delete c._old;
-        if (i >= 0) { const old = db.categories[i].slug; db.categories[i] = c; db.products.forEach(p => { if (p.category === old) p.category = c.slug; }); }
-        else db.categories.push(c);
-        save();
-      },
-      async deleteCategory(slug) {
-        admin(); if (db.products.some(p => p.category === slug)) throw new Error('category_in_use');
-        db.categories = db.categories.filter(c => c.slug !== slug); save();
-      },
       async customers() {
         admin();
         return delay(db.users.map(u => {
@@ -1011,21 +884,306 @@ window.I18N = {
           r.onload = () => {
             const img = new Image(); img.onerror = rej;
             img.onload = () => {
-              const k = Math.min(1, 600 / Math.max(img.width, img.height)), c = document.createElement('canvas');
+              const k = Math.min(1, 750 / Math.max(img.width, img.height)), c = document.createElement('canvas');
               c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
-              c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); res(c.toDataURL('image/jpeg', .8));
+              c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); res(c.toDataURL('image/jpeg', .85));
             };
             img.src = r.result;
           };
           r.readAsDataURL(file);
         });
-      },
-      reset() { localStorage.removeItem(KEY); location.reload(); }
+      }
+    };
+  }
+  window.API = mock();
+})();
+
+/* ======================= UNIVERSAL 3D PHOTO ENGINE (تحويل أي صورة حقيقية إلى مجسم 3D) ======================= */
+window.Photo3D = (function () {
+  const T = window.THREE;
+
+  function loadImageTexture(url) {
+    return new Promise((resolve) => {
+      const loader = new T.TextureLoader();
+      loader.setCrossOrigin('anonymous');
+      loader.load(
+        url,
+        (tex) => {
+          tex.encoding = T.sRGBEncoding;
+          tex.anisotropy = 8;
+          resolve(tex);
+        },
+        undefined,
+        () => {
+          // Fallback canvas texture if CORS blocks an external link
+          const c = document.createElement('canvas'); c.width = 512; c.height = 512;
+          const ctx = c.getContext('2d');
+          ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, 512, 512);
+          ctx.fillStyle = '#dc2626'; ctx.font = 'bold 34px Cairo, sans-serif'; ctx.textAlign = 'center';
+          ctx.fillText('DAKHAKHNI 3D', 256, 265);
+          const fb = new T.CanvasTexture(c);
+          resolve(fb);
+        }
+      );
+    });
+  }
+
+  function createRoundedSlabGeo(w, h, d, r) {
+    const x = w / 2 - r, y = h / 2 - r;
+    const shape = new T.Shape();
+    shape.moveTo(-x, -y - r);
+    shape.lineTo(x, -y - r);
+    shape.quadraticCurveTo(x + r, -y - r, x + r, -y);
+    shape.lineTo(x + r, y);
+    shape.quadraticCurveTo(x + r, y + r, x, y + r);
+    shape.lineTo(-x, y + r);
+    shape.quadraticCurveTo(-x - r, y + r, -x - r, y);
+    shape.lineTo(-x - r, -y);
+    shape.quadraticCurveTo(-x - r, -y - r, -x, -y - r);
+
+    const geo = new T.ExtrudeGeometry(shape, {
+      depth: d,
+      bevelEnabled: true,
+      bevelThickness: 0.03,
+      bevelSize: 0.03,
+      bevelSegments: 5,
+      curveSegments: 18
+    });
+    geo.translate(0, 0, -d / 2);
+
+    // Normalize UVs on front/back faces so any image maps cleanly 0..1
+    const pos = geo.attributes.position;
+    const uv = geo.attributes.uv;
+    const fullW = w + 0.06, fullH = h + 0.06;
+    for (let i = 0; i < pos.count; i++) {
+      const px = pos.getX(i), py = pos.getY(i);
+      uv.setXY(i, (px / fullW) + 0.5, (py / fullH) + 0.5);
+    }
+    uv.needsUpdate = true;
+    return geo;
+  }
+
+  async function build3DPhotoCard(imageUrl, w = 2.1, h = 2.1, depth = 0.14) {
+    const tex = await loadImageTexture(imageUrl);
+    const geo = createRoundedSlabGeo(w, h, depth, 0.22);
+
+    const frontMat = new T.MeshStandardMaterial({
+      map: tex,
+      roughness: 0.18,
+      metalness: 0.08
+    });
+    const edgeMat = new T.MeshStandardMaterial({
+      color: 0xe2e8f0,
+      roughness: 0.2,
+      metalness: 0.65
+    });
+
+    const mesh = new T.Mesh(geo, [frontMat, edgeMat]);
+    const group = new T.Group();
+    group.add(mesh);
+
+    // حلقة ظل ناعمة أسفل المجسم
+    const shadowGeo = new T.PlaneGeometry(w * 1.15, 0.45);
+    const shadowCanvas = document.createElement('canvas');
+    shadowCanvas.width = 256; shadowCanvas.height = 64;
+    const sctx = shadowCanvas.getContext('2d');
+    const grad = sctx.createRadialGradient(128, 32, 8, 128, 32, 120);
+    grad.addColorStop(0, 'rgba(15, 23, 42, 0.22)');
+    grad.addColorStop(1, 'rgba(15, 23, 42, 0)');
+    sctx.fillStyle = grad;
+    sctx.fillRect(0, 0, 256, 64);
+    const shadowTex = new T.CanvasTexture(shadowCanvas);
+    const shadowMesh = new T.Mesh(shadowGeo, new T.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false }));
+    shadowMesh.rotation.x = -Math.PI / 2;
+    shadowMesh.position.y = -(h / 2) - 0.35;
+    group.add(shadowMesh);
+
+    return group;
+  }
+
+  /* 1. مسرح عرض 3D لمجموعة صور في الصفحة الرئيسية */
+  async function mountHeroCarousel(canvas, items, onSelectChange) {
+    if (!T || !canvas || !items.length) return null;
+    const renderer = new T.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.outputEncoding = T.sRGBEncoding;
+
+    const scene = new T.Scene();
+    const camera = new T.PerspectiveCamera(36, canvas.clientWidth / canvas.clientHeight, 0.1, 50);
+    camera.position.set(0, 0.15, 6.2);
+
+    scene.add(new T.AmbientLight(0xffffff, 0.92));
+    const dir1 = new T.DirectionalLight(0xffffff, 0.75);
+    dir1.position.set(4, 6, 7);
+    scene.add(dir1);
+    const rim = new T.DirectionalLight(0xfecaca, 0.45);
+    rim.position.set(-4, -2, -5);
+    scene.add(rim);
+
+    const cards = [];
+    for (let i = 0; i < items.length; i++) {
+      const grp = await build3DPhotoCard(items[i].image_url, 2.05, 2.05, 0.12);
+      scene.add(grp);
+      cards.push(grp);
+    }
+
+    let idx = 0, alive = true, drag = false, startX = 0, spinOffset = 0, mx = 0, my = 0;
+    function setIdx(next) {
+      idx = (next + cards.length) % cards.length;
+      spinOffset = 0;
+      if (onSelectChange) onSelectChange(idx);
+    }
+    if (onSelectChange) onSelectChange(0);
+
+    canvas.addEventListener('pointerdown', (e) => { drag = true; startX = e.clientX; });
+    window.addEventListener('pointermove', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      mx = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+      my = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+      if (!drag) return;
+      const dx = e.clientX - startX;
+      startX = e.clientX;
+      spinOffset += dx * 0.014;
+    });
+    window.addEventListener('pointerup', () => {
+      if (!drag) return;
+      drag = false;
+      if (spinOffset > 0.65) setIdx(idx - 1);
+      else if (spinOffset < -0.65) setIdx(idx + 1);
+      else spinOffset = 0;
+    });
+
+    const onResize = () => {
+      if (!canvas.clientWidth) return;
+      renderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
+      camera.aspect = canvas.clientWidth / canvas.clientHeight;
+      camera.updateProjectionMatrix();
+    };
+    onResize();
+    window.addEventListener('resize', onResize);
+
+    const clock = new T.Clock();
+    function animate() {
+      if (!alive) return;
+      requestAnimationFrame(animate);
+      const t = clock.getElapsedTime();
+      const total = cards.length;
+      cards.forEach((grp, i) => {
+        let off = i - idx;
+        if (off > total / 2) off -= total;
+        if (off < -total / 2) off += total;
+
+        const tx = off * 2.55;
+        const tz = off === 0 ? 0.55 : -1.4 - Math.abs(off) * 0.4;
+        const ty = off === 0 ? Math.sin(t * 1.8) * 0.07 : -0.15;
+        const tScale = off === 0 ? 1.05 : 0.72;
+
+        grp.position.x += (tx - grp.position.x) * 0.1;
+        grp.position.y += (ty - grp.position.y) * 0.1;
+        grp.position.z += (tz - grp.position.z) * 0.1;
+        const s = grp.scale.x + (tScale - grp.scale.x) * 0.1;
+        grp.scale.set(s, s, s);
+
+        if (off === 0) {
+          const targetRy = drag ? spinOffset : Math.sin(t * 0.9) * 0.24 + mx * 0.28;
+          const targetRx = -my * 0.18;
+          grp.rotation.y += (targetRy - grp.rotation.y) * 0.12;
+          grp.rotation.x += (targetRx - grp.rotation.x) * 0.12;
+        } else {
+          grp.rotation.y += (-off * 0.45 - grp.rotation.y) * 0.1;
+          grp.rotation.x += (0 - grp.rotation.x) * 0.1;
+        }
+      });
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    return {
+      next: () => setIdx(idx + 1),
+      prev: () => setIdx(idx - 1),
+      get current() { return idx; },
+      destroy() { alive = false; window.removeEventListener('resize', onResize); renderer.dispose(); }
     };
   }
 
-  window.API = mock();
+  /* 2. عارض 360° تفاعلي لأي صورة منتج في صفحة التفاصيل */
+  async function mountProduct360(canvas, imageUrl) {
+    if (!T || !canvas) return null;
+    const renderer = new T.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.outputEncoding = T.sRGBEncoding;
+
+    const scene = new T.Scene();
+    const camera = new T.PerspectiveCamera(35, 1, 0.1, 50);
+    camera.position.set(0, 0.1, 5.2);
+
+    scene.add(new T.AmbientLight(0xffffff, 0.95));
+    const key = new T.DirectionalLight(0xffffff, 0.8);
+    key.position.set(3, 5, 6);
+    scene.add(key);
+
+    const card = await build3DPhotoCard(imageUrl, 2.25, 2.25, 0.14);
+    scene.add(card);
+
+    let alive = true, drag = false, prevX = 0, prevY = 0, rotY = 0.25, rotX = -0.05;
+    canvas.addEventListener('pointerdown', (e) => { drag = true; prevX = e.clientX; prevY = e.clientY; });
+    window.addEventListener('pointermove', (e) => {
+      if (!drag) return;
+      rotY += (e.clientX - prevX) * 0.015;
+      rotX = Math.max(-0.6, Math.min(0.6, rotX + (e.clientY - prevY) * 0.01));
+      prevX = e.clientX; prevY = e.clientY;
+    });
+    window.addEventListener('pointerup', () => { drag = false; });
+
+    const onResize = () => {
+      if (!canvas.clientWidth) return;
+      renderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
+      camera.aspect = canvas.clientWidth / canvas.clientHeight;
+      camera.updateProjectionMatrix();
+    };
+    onResize();
+    window.addEventListener('resize', onResize);
+
+    const clock = new T.Clock();
+    function animate() {
+      if (!alive) return;
+      requestAnimationFrame(animate);
+      const t = clock.getElapsedTime();
+      if (!drag) rotY += 0.008; // دوران 360° تلقائي ناعم عند عدم السحب
+      card.rotation.y += (rotY - card.rotation.y) * 0.15;
+      card.rotation.x += (rotX - card.rotation.x) * 0.15;
+      card.position.y = Math.sin(t * 1.6) * 0.06;
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    return {
+      destroy() { alive = false; window.removeEventListener('resize', onResize); renderer.dispose(); }
+    };
+  }
+
+  return { mountHeroCarousel, mountProduct360 };
 })();
+
+/* ======================= 3D TILT FOR PRODUCT CARDS ======================= */
+document.addEventListener('pointermove', (e) => {
+  const card = e.target.closest('.card');
+  if (!card) return;
+  const rect = card.getBoundingClientRect();
+  const x = (e.clientX - rect.left) / rect.width;
+  const y = (e.clientY - rect.top) / rect.height;
+  const rotateY = (x - 0.5) * 14;
+  const rotateX = (0.5 - y) * 14;
+  card.style.transform = `translateY(-5px) rotateX(${rotateX.toFixed(1)}deg) rotateY(${rotateY.toFixed(1)}deg)`;
+  card.style.setProperty('--gx', `${(x * 100).toFixed(0)}%`);
+  card.style.setProperty('--gy', `${(y * 100).toFixed(0)}%`);
+});
+document.addEventListener('pointerout', (e) => {
+  const card = e.target.closest('.card');
+  if (card && !card.contains(e.relatedTarget)) {
+    card.style.transform = '';
+  }
+});
 
 /* ======================= FLY-TO-CART ANIMATION ======================= */
 function animateFlyToCart(sourceEl) {
@@ -1062,7 +1220,7 @@ function animateFlyToCart(sourceEl) {
 /* ======================= STOREFRONT APP ======================= */
 function initShop() {
   const I = window.I18N, API = window.API;
-  const S = { lang: 'ar', cats: [], prods: [], set: {}, user: null, cart: [], appliedCoupon: null };
+  const S = { lang: 'ar', cats: [], prods: [], set: {}, user: null, cart: [], appliedCoupon: null, cleanup: [] };
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const E = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -1078,6 +1236,7 @@ function initShop() {
   const catOf = p => S.cats.find(c => c.slug === p.category);
   const prodOf = id => S.prods.find(p => p.id === id);
   const isOn = k => S.set[k] === true || S.set[k] === 'true';
+  const kill3D = () => { S.cleanup.forEach(fn => { try { fn(); } catch (e) {} }); S.cleanup = []; };
 
   let toastT;
   function toast(msg, bad) {
@@ -1115,7 +1274,7 @@ function initShop() {
   }
   function cartLines() { return S.cart.map(i => ({ ...i, p: prodOf(i.id) })).filter(l => l.p); }
   const subtotal = () => cartLines().reduce((s, l) => s + l.p.price * l.qty, 0);
-  const shipFor = sub => { const fee = +S.set.shipping_fee || 0, free = +S.set.free_shipping_over || 0; return (free > 0 && sub >= free) || sub === 0 ? 0 : fee; };
+  const shipFor = sub => { const fee = +S.set.shipping_fee || 0; return sub === 0 ? 0 : fee; };
 
   function renderNav() {
     const u = S.user;
@@ -1133,7 +1292,12 @@ function initShop() {
     const out = p.stock <= 0, sale = p.compare_price && p.compare_price > p.price, hasOpt = (p.options || []).length;
     const pct = sale ? Math.round(((p.compare_price - p.price) / p.compare_price) * 100) : 0;
     return `<article class="card glass" style="animation-delay:${(idx || 0) * 45}ms">
-      <a class="ph" href="#/p/${p.id}" aria-label="${E(L(p, 'name'))}">${art(p)}${out ? `<b class="badge off">${t('sold_out')}</b>` : sale ? `<b class="badge">-${pct}%</b>` : ''}</a>
+      <div class="card-glare"></div>
+      <a class="ph" href="#/p/${p.id}" aria-label="${E(L(p, 'name'))}">
+        ${art(p)}
+        ${out ? `<b class="badge off">${t('sold_out')}</b>` : sale ? `<b class="badge">-${pct}%</b>` : ''}
+        <span class="badge-3d">3D 360°</span>
+      </a>
       <div class="meta"><div class="brand">${E(p.brand)}</div><a class="nm" href="#/p/${p.id}">${E(L(p, 'name'))}</a>
       <div class="pr"><b>${money(p.price)}</b>${sale ? `<s>${money(p.compare_price)}</s>` : ''}</div>
       ${out ? `<button class="mini" disabled>${t('sold_out')}</button>` : `<button class="mini" data-act="${hasOpt ? 'open' : 'quick'}" data-id="${p.id}">${hasOpt ? t('choose') : t('add')}</button>`}</div></article>`;
@@ -1149,16 +1313,24 @@ function initShop() {
       <section class="hero-banner">
         <div class="hero-inner glass">
           <div>
-            <span class="hero-pill">EL-DKHAKHNY STORE • SINCE 2010</span>
-            <h1>${S.lang === 'ar' ? 'عالم الفيب والليكويد والشيش الفاخرة بين إيديك' : 'Premium Vapes, E-Liquids & Shisha'}</h1>
-            <p>${S.lang === 'ar' ? 'أحدث أجهزة البود سيستم، النكهات المستوردة، الكويلات الأصلية والمعسلات الفاخرة — توصيل سريع لجميع محافظات مصر.' : 'Latest pod systems, imported e-liquids, original coils and premium shisha delivered across Egypt.'}</p>
+            <span class="hero-pill">EL-DKHAKHNY 3D STUDIO • SINCE 2010</span>
+            <h1>${S.lang === 'ar' ? 'استكشف منتجات الدخاخني ستور بتقنية العرض 3D' : 'Explore Dakhakhni Products in Interactive 3D'}</h1>
+            <p>${S.lang === 'ar' ? 'اسحب المنتجات في المسرح ثلاثي الأبعاد أو افتح أي منتج لتدويره 360° — أجهزة فيب، ليكويد مستورد، بودات، معسلات وشيش أصلية 100%.' : 'Drag products in 3D or inspect any item in 360° — authentic vapes, e-liquids, coils and shisha.'}</p>
             <div style="display:flex; gap:10px; flex-wrap:wrap;">
               <a class="cta" href="#/shop">${t('shop_now')}</a>
               <button class="ghost" type="button" id="openOfferHero">🎁 ${S.lang === 'ar' ? 'عروض وكوبونات اليوم' : 'Today\'s Offers'}</button>
             </div>
           </div>
-          <div class="hero-img-wrap">
-            <img src="${E(window.STORE_IMAGES.hero)}" alt="الدخاخني ستور">
+
+          <div class="hero-3d-stage">
+            <canvas id="hero3dCanvas"></canvas>
+            <div class="stage-hud">
+              <a href="#/shop" id="stageLink" class="stage-title">...</a>
+              <div class="stage-arrows">
+                <button type="button" class="mini-arrow" id="stagePrev">→</button>
+                <button type="button" class="mini-arrow" id="stageNext">←</button>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -1184,8 +1356,25 @@ function initShop() {
         <div class="sec-h"><h2>${t('featured')}</h2><a href="#/shop">${t('view_all')} ←</a></div>
         ${grid(list)}
       </section>`,
-      after() {
+      async after() {
         $('#openOfferHero')?.addEventListener('click', () => showPromoPopup(true));
+        const canvas = $('#hero3dCanvas');
+        const stageItems = list.slice(0, 6);
+        if (canvas && stageItems.length && window.Photo3D) {
+          const ctrl = await window.Photo3D.mountHeroCarousel(canvas, stageItems, (i) => {
+            const it = stageItems[i];
+            const link = $('#stageLink');
+            if (link && it) {
+              link.textContent = `${L(it, 'name')} — ${money(it.price)}`;
+              link.href = `#/p/${it.id}`;
+            }
+          });
+          if (ctrl) {
+            $('#stagePrev').onclick = () => ctrl.prev();
+            $('#stageNext').onclick = () => ctrl.next();
+            S.cleanup.push(() => ctrl.destroy());
+          }
+        }
       }
     };
   };
@@ -1234,7 +1423,12 @@ function initShop() {
     const rel = S.prods.filter(x => x.category === p.category && x.id !== p.id).slice(0, 4);
     const opts = (p.options || []).map((o, i) => `<label class="fld">${E(L(o, 'label'))}<select data-opt="${i}">${(o.values || []).map(v => `<option>${E(v)}</option>`).join('')}</select></label>`).join('');
     return {
-      html: `<section class="sec pdp"><div class="pdp-media">${art(p)}</div>
+      html: `<section class="sec pdp">
+      <div class="pdp-media">
+        <canvas id="pdp3dCanvas"></canvas>
+        <img id="pdpHiddenImg" src="${E(p.image_url || window.STORE_IMAGES.vape1)}" style="display:none;" alt="">
+        <span class="hint-3d">🔄 اسحب لتدوير الصورة 360° في الفضاء ثلاثي الأبعاد</span>
+      </div>
       <div class="pdp-info glass" style="padding:26px; border-radius:26px;">
         <a style="color:var(--c); font-weight:800; font-size:0.84rem;" href="#/shop?cat=${E(p.category)}">${c ? E(L(c, 'name')) : ''}</a>
         <div class="brand" style="margin-top:4px;">${E(p.brand)}</div>
@@ -1248,7 +1442,12 @@ function initShop() {
         <p class="stock">${out ? t('sold_out') : p.stock <= 5 ? t('low_stock', { n: p.stock }) : t('in_stock')}</p>
       </div></section>
       ${rel.length ? `<section class="sec"><div class="sec-h"><h2>${t('related')}</h2></div>${grid(rel)}</section>` : ''}`,
-      after() {
+      async after() {
+        const cv = $('#pdp3dCanvas');
+        if (cv && window.Photo3D) {
+          const viewer = await window.Photo3D.mountProduct360(cv, p.image_url || window.STORE_IMAGES.vape1);
+          if (viewer) S.cleanup.push(() => viewer.destroy());
+        }
         const qi = $('#qty'), clamp = () => { qi.value = Math.max(1, Math.min(Math.max(1, p.stock), parseInt(qi.value, 10) || 1)); return +qi.value; };
         $$('[data-q]').forEach(b => b.onclick = () => { qi.value = clamp() + +b.dataset.q; clamp(); }); qi.onchange = clamp;
         const optVal = () => $$('[data-opt]').map(s => s.value).join(' / ');
@@ -1366,7 +1565,6 @@ function initShop() {
     };
   };
 
-  /* 1. الإيميل اختياري بالكامل عند التسجيل والدخول */
   function authForm(kind, next) {
     const reg = kind === 'register';
     const loginLabel = S.lang === 'ar' ? 'رقم الموبايل أو البريد الإلكتروني' : 'Phone number or Email';
@@ -1406,7 +1604,7 @@ function initShop() {
     };
   }
 
-  const STATUS_CLS = { new: 'new', confirmed: 'ok', shipped: 'ok', delivered: 'done', cancelled: 'bad', pending: 'new', paid: 'done', failed: 'bad', refunded: 'bad' };
+  const STATUS_CLS = { new: 'new', confirmed: 'ok', shipped: 'ok', delivered: 'done', cancelled: 'bad' };
   V.account = async function (tab) {
     if (!S.user) return { redirect: '#/login?next=' + encodeURIComponent('/account') };
     tab = tab || 'orders'; const u = S.user;
@@ -1461,6 +1659,7 @@ function initShop() {
   let seq = 0;
   async function route(keepScroll) {
     const my = ++seq, raw = location.hash.replace(/^#/, '') || '/', [path, qs] = raw.split('?'), q = new URLSearchParams(qs || ''), seg = path.split('/').filter(Boolean);
+    kill3D();
     const view = $('#view'); let r;
     try {
       if (!seg.length) r = V.home();
@@ -1508,10 +1707,10 @@ function initShop() {
   })();
 }
 
-/* ======================= ADMIN DASHBOARD (With Popup, Promos & Discounts) ======================= */
+/* ======================= ADMIN DASHBOARD ======================= */
 function initAdmin() {
   const I = window.I18N, API = window.API;
-  const A = { lang: 'ar', user: null, d: {}, f: { status: '', pay: '', q: '', pq: '', pc: '', cq: '' } };
+  const A = { lang: 'ar', user: null, d: {} };
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const E = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -1523,8 +1722,7 @@ function initAdmin() {
   const pmKey = m => 'pm_' + (m === 'vodafone_cash' ? 'vodafone' : m);
   const gov = en => { const g = (window.GOVS || []).find(x => x[0] === en); return g ? (A.lang === 'ar' ? g[1] : g[0]) : en; };
   const dayKey = d => { const x = new Date(d); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
-  const cls = { new: 'new', confirmed: 'ok', shipped: 'ok', delivered: 'done', cancelled: 'bad', pending: 'new', paid: 'done', failed: 'bad', refunded: 'bad' };
-  const ST = ['new', 'confirmed', 'shipped', 'delivered', 'cancelled'], PS = ['pending', 'paid', 'failed', 'refunded'];
+  const ST = ['new', 'confirmed', 'shipped', 'delivered', 'cancelled'];
   let tt;
   function toast(m, bad) { const el = $('#toast'); el.textContent = m; el.className = 'toast show' + (bad ? ' bad' : ''); clearTimeout(tt); tt = setTimeout(() => { el.className = 'toast'; }, 3000); }
   function lang(l) { A.lang = l; store.set('cl_lang', l); document.documentElement.lang = l; document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr'; document.title = t('a_title'); }
@@ -1574,7 +1772,7 @@ function initAdmin() {
     const kp = (l, v, al) => `<div class="kpi ${al ? 'alert' : ''}"><span>${t(l)}</span><b>${v}</b></div>`;
     main(`<h1>${t('a_overview')}</h1>
       <div class="kpis">${kp('k_today', money(byDay[tk] || 0))}${kp('k_all', money(all))}${kp('k_new', newN, newN > 0)}${kp('k_low', low, low > 0)}${kp('k_cust', A.d.customers.length)}</div>
-      <div class="panel-box"><h3>${t('a_recent')}</h3>${ordersTable(A.d.orders.slice(0, 8), false)}</div>`);
+      <div class="panel-box"><h3>${t('a_recent')}</h3>${ordersTable(A.d.orders.slice(0, 8))}</div>`);
     bindOrderRows();
   };
 
@@ -1629,7 +1827,7 @@ function initAdmin() {
       <label class="fld">${t('a_name_ar')}<input id="f_nar" value="${E(p.name_ar || '')}"></label><label class="fld">${t('a_name_en')}<input id="f_nen" value="${E(p.name_en || '')}"></label>
       <label class="fld">${t('a_price')}<input id="f_price" type="number" value="${p.price}"></label><label class="fld">${t('a_compare')}<input id="f_cmp" type="number" value="${p.compare_price || ''}"></label>
       <label class="fld">${t('a_stock')} (0 = نفدت الكمية)<input id="f_stock" type="number" value="${p.stock}"></label>
-      <div class="fld full">${t('a_image')}<div class="a-bar" style="margin:0"><input type="file" id="f_file" accept="image/*" style="width:auto"><input id="f_img" class="grow" placeholder="رابط الصورة..." value="${E(p.image_url || '')}"></div></div>
+      <div class="fld full">${t('a_image')}<div class="a-bar" style="margin:0"><input type="file" id="f_file" accept="image/*" style="width:auto"><input id="f_img" class="grow" placeholder="رابط الصورة أو ارفع ملف..." value="${E(p.image_url || '')}"></div></div>
       <label class="fld full">${t('a_desc_ar')}<textarea id="f_dar" rows="2">${E(p.desc_ar || '')}</textarea></label>
       <label class="chk"><input type="checkbox" id="f_feat" ${p.featured ? 'checked' : ''}> ${t('a_featured')}</label><label class="chk"><input type="checkbox" id="f_on" ${p.active ? 'checked' : ''}> ${t('a_active')}</label>
       <div class="full"><button class="btn pri" type="submit">${t('save')}</button></div></form>`);
@@ -1652,7 +1850,6 @@ function initAdmin() {
       ${A.d.cats.map(c => `<tr><td><img class="thumb" src="${E(c.image_url)}"></td><td><b>${E(c.name_ar)}</b> / ${E(c.name_en)}</td><td>${E(c.slug)}</td></tr>`).join('')}</tbody></table></div>`);
   };
 
-  /* 4. إدارة العروض والبوب-أب وكوبونات الخصم */
   V.promo = function () {
     const s = A.d.settings;
     const coupons = s.coupons || [];
